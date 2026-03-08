@@ -1,0 +1,1214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>International Women's Day - Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script
+      defer
+      src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Quicksand:wght@300;400;500&display=swap");
+
+      .font-elegant {
+        font-family: "Cormorant Garamond", serif;
+      }
+      .font-soft {
+        font-family: "Quicksand", sans-serif;
+      }
+
+      @keyframes float-petal {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0deg) scale(1);
+        }
+        25% {
+          transform: translateY(-30px) rotate(90deg) scale(1.1);
+        }
+        50% {
+          transform: translateY(-10px) rotate(180deg) scale(1);
+        }
+        75% {
+          transform: translateY(-40px) rotate(270deg) scale(0.9);
+        }
+      }
+
+      @keyframes sway {
+        0%,
+        100% {
+          transform: rotate(-3deg);
+        }
+        50% {
+          transform: rotate(3deg);
+        }
+      }
+
+      @keyframes butterfly-fly {
+        0% {
+          transform: translate(0, 0) rotate(0deg);
+        }
+        25% {
+          transform: translate(50px, -30px) rotate(10deg);
+        }
+        50% {
+          transform: translate(100px, 0) rotate(-5deg);
+        }
+        75% {
+          transform: translate(50px, 30px) rotate(5deg);
+        }
+        100% {
+          transform: translate(0, 0) rotate(0deg);
+        }
+      }
+
+      @keyframes wing-flap {
+        0%,
+        100% {
+          transform: scaleX(1);
+        }
+        50% {
+          transform: scaleX(0.3);
+        }
+      }
+
+      @keyframes ribbon-flow {
+        0% {
+          stroke-dashoffset: 1000;
+        }
+        100% {
+          stroke-dashoffset: 0;
+        }
+      }
+
+      @keyframes sparkle {
+        0%,
+        100% {
+          opacity: 0;
+          transform: scale(0);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      @keyframes heart-beat {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        25% {
+          transform: scale(1.1);
+        }
+        50% {
+          transform: scale(1);
+        }
+        75% {
+          transform: scale(1.15);
+        }
+      }
+
+      @keyframes eight-glow {
+        0%,
+        100% {
+          filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.5));
+        }
+        50% {
+          filter: drop-shadow(0 0 30px rgba(168, 85, 247, 0.8));
+        }
+      }
+
+      @keyframes bloom {
+        0% {
+          transform: scale(0) rotate(-180deg);
+          opacity: 0;
+        }
+        50% {
+          transform: scale(1.2) rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          transform: scale(1) rotate(0deg);
+          opacity: 1;
+        }
+      }
+
+      .animate-float-petal {
+        animation: float-petal 8s ease-in-out infinite;
+      }
+      .animate-sway {
+        animation: sway 4s ease-in-out infinite;
+      }
+      .animate-butterfly {
+        animation: butterfly-fly 15s ease-in-out infinite;
+      }
+      .animate-wing {
+        animation: wing-flap 0.2s ease-in-out infinite;
+      }
+      .animate-ribbon {
+        animation: ribbon-flow 3s ease-out forwards;
+      }
+      .animate-sparkle {
+        animation: sparkle 2s ease-in-out infinite;
+      }
+      .animate-heart {
+        animation: heart-beat 2s ease-in-out infinite;
+      }
+      .animate-eight-glow {
+        animation: eight-glow 3s ease-in-out infinite;
+      }
+      .animate-bloom {
+        animation: bloom 1s ease-out forwards;
+      }
+
+      .glass-lavender {
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.15) 0%,
+          rgba(216, 180, 254, 0.1) 100%
+        );
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      input:focus {
+        box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.3);
+      }
+
+      .strength-bar {
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen overflow-x-hidden font-soft">
+    <!-- Background Gradient -->
+    <div
+      class="fixed inset-0 bg-gradient-to-br from-purple-100 via-pink-50 to-fuchsia-100"
+    ></div>
+
+    <!-- Full Screen SVG Background -->
+    <svg
+      class="fixed inset-0 w-full h-full pointer-events-none"
+      viewBox="0 0 1920 1080"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <defs>
+        <!-- Purple Rose Gradient -->
+        <linearGradient id="purpleRoseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #c084fc" />
+          <stop offset="50%" style="stop-color: #a855f7" />
+          <stop offset="100%" style="stop-color: #9333ea" />
+        </linearGradient>
+
+        <!-- Lavender Gradient -->
+        <linearGradient id="lavenderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #e9d5ff" />
+          <stop offset="50%" style="stop-color: #d8b4fe" />
+          <stop offset="100%" style="stop-color: #c084fc" />
+        </linearGradient>
+
+        <!-- Silver Gradient -->
+        <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color: #f3f4f6" />
+          <stop offset="50%" style="stop-color: #d1d5db" />
+          <stop offset="100%" style="stop-color: #9ca3af" />
+        </linearGradient>
+
+        <!-- Butterfly Purple Gradient -->
+        <linearGradient
+          id="butterflyPurpleGrad"
+          x1="0%"
+          y1="0%"
+          x2="100%"
+          y2="100%"
+        >
+          <stop offset="0%" style="stop-color: #f0abfc" />
+          <stop offset="50%" style="stop-color: #e879f9" />
+          <stop offset="100%" style="stop-color: #d946ef" />
+        </linearGradient>
+
+        <!-- Detailed Lily Symbol -->
+        <symbol id="lily" viewBox="0 0 100 120">
+          <!-- Petals -->
+          <path
+            d="M50 20 Q70 40 60 70 L50 80 L40 70 Q30 40 50 20"
+            fill="url(#lavenderGrad)"
+            opacity="0.9"
+          />
+          <path
+            d="M50 20 Q80 50 65 75 L50 80 L50 70 Q60 45 50 20"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.8"
+            transform="rotate(60 50 50)"
+          />
+          <path
+            d="M50 20 Q80 50 65 75 L50 80 L50 70 Q60 45 50 20"
+            fill="url(#lavenderGrad)"
+            opacity="0.8"
+            transform="rotate(-60 50 50)"
+          />
+          <path
+            d="M50 20 Q80 50 65 75 L50 80 L50 70 Q60 45 50 20"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.7"
+            transform="rotate(120 50 50)"
+          />
+          <path
+            d="M50 20 Q80 50 65 75 L50 80 L50 70 Q60 45 50 20"
+            fill="url(#lavenderGrad)"
+            opacity="0.7"
+            transform="rotate(-120 50 50)"
+          />
+          <path
+            d="M50 20 Q80 50 65 75 L50 80 L50 70 Q60 45 50 20"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.6"
+            transform="rotate(180 50 50)"
+          />
+          <!-- Center -->
+          <circle cx="50" cy="50" r="8" fill="#fef3c7" />
+          <circle cx="48" cy="48" r="2" fill="#f59e0b" />
+          <circle cx="52" cy="52" r="2" fill="#f59e0b" />
+          <circle cx="50" cy="46" r="1.5" fill="#f59e0b" />
+          <!-- Stem -->
+          <path
+            d="M50 80 Q48 100 50 120"
+            stroke="#22c55e"
+            stroke-width="3"
+            fill="none"
+          />
+          <!-- Leaves -->
+          <path d="M48 95 Q30 90 25 100 Q38 98 48 95" fill="#22c55e" />
+          <path d="M52 105 Q70 100 75 110 Q62 108 52 105" fill="#22c55e" />
+        </symbol>
+
+        <!-- Orchid Symbol -->
+        <symbol id="orchid" viewBox="0 0 80 100">
+          <!-- Main petals -->
+          <ellipse
+            cx="40"
+            cy="25"
+            rx="18"
+            ry="22"
+            fill="url(#lavenderGrad)"
+            opacity="0.9"
+          />
+          <ellipse
+            cx="25"
+            cy="40"
+            rx="15"
+            ry="20"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.8"
+            transform="rotate(-30 40 50)"
+          />
+          <ellipse
+            cx="55"
+            cy="40"
+            rx="15"
+            ry="20"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.8"
+            transform="rotate(30 40 50)"
+          />
+          <!-- Lower petals -->
+          <ellipse
+            cx="30"
+            cy="55"
+            rx="12"
+            ry="16"
+            fill="url(#lavenderGrad)"
+            opacity="0.7"
+            transform="rotate(-15 40 50)"
+          />
+          <ellipse
+            cx="50"
+            cy="55"
+            rx="12"
+            ry="16"
+            fill="url(#lavenderGrad)"
+            opacity="0.7"
+            transform="rotate(15 40 50)"
+          />
+          <!-- Lip (labellum) -->
+          <path
+            d="M40 45 Q30 55 35 65 Q40 70 45 65 Q50 55 40 45"
+            fill="#fcd34d"
+          />
+          <path
+            d="M38 50 Q40 55 42 50"
+            stroke="#9333ea"
+            stroke-width="1"
+            fill="none"
+          />
+          <!-- Column -->
+          <ellipse cx="40" cy="42" rx="4" ry="6" fill="#fef3c7" />
+          <!-- Stem -->
+          <path
+            d="M40 70 Q38 85 40 100"
+            stroke="#22c55e"
+            stroke-width="2"
+            fill="none"
+          />
+        </symbol>
+
+        <!-- Butterfly Symbol -->
+        <symbol id="butterfly" viewBox="0 0 80 60">
+          <g class="animate-wing" style="transform-origin: 40px 30px">
+            <ellipse
+              cx="25"
+              cy="20"
+              rx="20"
+              ry="15"
+              fill="url(#butterflyPurpleGrad)"
+              opacity="0.9"
+            />
+            <ellipse
+              cx="20"
+              cy="40"
+              rx="15"
+              ry="12"
+              fill="url(#butterflyPurpleGrad)"
+              opacity="0.8"
+            />
+            <circle cx="25" cy="18" r="5" fill="#fce7f3" opacity="0.6" />
+            <circle cx="20" cy="38" r="3" fill="#fce7f3" opacity="0.6" />
+          </g>
+          <g class="animate-wing" style="transform-origin: 40px 30px">
+            <ellipse
+              cx="55"
+              cy="20"
+              rx="20"
+              ry="15"
+              fill="url(#butterflyPurpleGrad)"
+              opacity="0.9"
+            />
+            <ellipse
+              cx="60"
+              cy="40"
+              rx="15"
+              ry="12"
+              fill="url(#butterflyPurpleGrad)"
+              opacity="0.8"
+            />
+            <circle cx="55" cy="18" r="5" fill="#fce7f3" opacity="0.6" />
+            <circle cx="60" cy="38" r="3" fill="#fce7f3" opacity="0.6" />
+          </g>
+          <ellipse cx="40" cy="30" rx="4" ry="20" fill="#581c87" />
+          <path
+            d="M38 12 Q35 5 30 3"
+            stroke="#581c87"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <path
+            d="M42 12 Q45 5 50 3"
+            stroke="#581c87"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <circle cx="30" cy="3" r="2" fill="#581c87" />
+          <circle cx="50" cy="3" r="2" fill="#581c87" />
+        </symbol>
+
+        <!-- Heart Symbol -->
+        <symbol id="heart" viewBox="0 0 50 50">
+          <path
+            d="M25 45 C10 35 0 25 0 15 C0 5 10 0 25 12 C40 0 50 5 50 15 C50 25 40 35 25 45"
+            fill="url(#purpleRoseGrad)"
+          />
+        </symbol>
+
+        <!-- Sparkle Symbol -->
+        <symbol id="sparkle" viewBox="0 0 20 20">
+          <path
+            d="M10 0 L11 8 L20 10 L11 12 L10 20 L9 12 L0 10 L9 8 Z"
+            fill="url(#silverGrad)"
+          />
+        </symbol>
+
+        <!-- Diamond Symbol -->
+        <symbol id="diamond" viewBox="0 0 30 40">
+          <path
+            d="M15 0 L30 15 L15 40 L0 15 Z"
+            fill="url(#lavenderGrad)"
+            opacity="0.8"
+          />
+          <path
+            d="M15 0 L25 15 L15 35"
+            fill="url(#purpleRoseGrad)"
+            opacity="0.5"
+          />
+          <path d="M5 15 L15 5" stroke="white" stroke-width="1" opacity="0.6" />
+        </symbol>
+      </defs>
+
+      <!-- Elegant Figure 8 - Central Element (Purple theme) -->
+      <g class="animate-eight-glow" transform="translate(960, 540)">
+        <g opacity="0.15">
+          <circle
+            cx="0"
+            cy="-120"
+            r="100"
+            fill="none"
+            stroke="url(#purpleRoseGrad)"
+            stroke-width="40"
+          />
+          <circle
+            cx="0"
+            cy="120"
+            r="100"
+            fill="none"
+            stroke="url(#purpleRoseGrad)"
+            stroke-width="40"
+          />
+        </g>
+        <!-- Lilies on the 8 -->
+        <use
+          href="#lily"
+          x="-45"
+          y="-270"
+          width="90"
+          height="108"
+          class="animate-sway"
+        />
+        <use
+          href="#orchid"
+          x="-40"
+          y="-160"
+          width="80"
+          height="100"
+          class="animate-sway"
+          style="animation-delay: 0.5s"
+        />
+        <use
+          href="#lily"
+          x="20"
+          y="-220"
+          width="70"
+          height="84"
+          class="animate-sway"
+          style="animation-delay: 1s"
+        />
+        <use
+          href="#orchid"
+          x="-100"
+          y="-200"
+          width="70"
+          height="87"
+          class="animate-sway"
+          style="animation-delay: 1.5s"
+        />
+        <use
+          href="#lily"
+          x="-45"
+          y="40"
+          width="90"
+          height="108"
+          class="animate-sway"
+          style="animation-delay: 0.3s"
+        />
+        <use
+          href="#orchid"
+          x="-40"
+          y="150"
+          width="80"
+          height="100"
+          class="animate-sway"
+          style="animation-delay: 0.8s"
+        />
+        <use
+          href="#lily"
+          x="20"
+          y="90"
+          width="70"
+          height="84"
+          class="animate-sway"
+          style="animation-delay: 1.3s"
+        />
+        <use
+          href="#orchid"
+          x="-100"
+          y="110"
+          width="70"
+          height="87"
+          class="animate-sway"
+          style="animation-delay: 1.8s"
+        />
+      </g>
+
+      <!-- Floating Petals -->
+      <g class="animate-float-petal">
+        <ellipse
+          cx="150"
+          cy="200"
+          rx="15"
+          ry="25"
+          fill="#e9d5ff"
+          opacity="0.7"
+          transform="rotate(30)"
+        />
+      </g>
+      <g class="animate-float-petal" style="animation-delay: 1s">
+        <ellipse
+          cx="300"
+          cy="150"
+          rx="12"
+          ry="20"
+          fill="#c084fc"
+          opacity="0.6"
+          transform="rotate(-20)"
+        />
+      </g>
+      <g class="animate-float-petal" style="animation-delay: 2s">
+        <ellipse
+          cx="1700"
+          cy="300"
+          rx="18"
+          ry="28"
+          fill="#f3e8ff"
+          opacity="0.8"
+          transform="rotate(45)"
+        />
+      </g>
+      <g class="animate-float-petal" style="animation-delay: 3s">
+        <ellipse
+          cx="1600"
+          cy="180"
+          rx="14"
+          ry="22"
+          fill="#d8b4fe"
+          opacity="0.7"
+          transform="rotate(-35)"
+        />
+      </g>
+      <g class="animate-float-petal" style="animation-delay: 4s">
+        <ellipse
+          cx="200"
+          cy="700"
+          rx="16"
+          ry="26"
+          fill="#a855f7"
+          opacity="0.5"
+          transform="rotate(60)"
+        />
+      </g>
+      <g class="animate-float-petal" style="animation-delay: 5s">
+        <ellipse
+          cx="1750"
+          cy="600"
+          rx="13"
+          ry="21"
+          fill="#e9d5ff"
+          opacity="0.7"
+          transform="rotate(-50)"
+        />
+      </g>
+
+      <!-- Butterflies -->
+      <g class="animate-butterfly" style="animation-delay: 0s">
+        <use href="#butterfly" x="100" y="100" width="80" height="60" />
+      </g>
+      <g
+        class="animate-butterfly"
+        style="animation-delay: 5s; animation-duration: 20s"
+      >
+        <use href="#butterfly" x="1700" y="200" width="70" height="52" />
+      </g>
+      <g
+        class="animate-butterfly"
+        style="animation-delay: 10s; animation-duration: 18s"
+      >
+        <use href="#butterfly" x="200" y="800" width="60" height="45" />
+      </g>
+
+      <!-- Corner Flowers -->
+      <use
+        href="#lily"
+        x="20"
+        y="20"
+        width="130"
+        height="156"
+        class="animate-sway"
+      />
+      <use
+        href="#orchid"
+        x="1760"
+        y="30"
+        width="100"
+        height="125"
+        class="animate-sway"
+        style="animation-delay: 1s"
+      />
+      <use
+        href="#lily"
+        x="30"
+        y="880"
+        width="110"
+        height="132"
+        class="animate-sway"
+        style="animation-delay: 0.5s"
+      />
+      <use
+        href="#orchid"
+        x="1780"
+        y="860"
+        width="90"
+        height="112"
+        class="animate-sway"
+        style="animation-delay: 1.5s"
+      />
+
+      <!-- Flowing Ribbons -->
+      <path
+        d="M0 350 Q200 300 400 350 Q600 400 800 330 Q1000 260 1200 350 Q1400 440 1600 350 Q1800 260 1920 330"
+        stroke="url(#silverGrad)"
+        stroke-width="8"
+        fill="none"
+        opacity="0.4"
+        stroke-dasharray="1000"
+        class="animate-ribbon"
+      />
+      <path
+        d="M0 750 Q300 700 500 770 Q700 840 900 750 Q1100 660 1300 750 Q1500 840 1700 750 Q1850 680 1920 730"
+        stroke="url(#lavenderGrad)"
+        stroke-width="6"
+        fill="none"
+        opacity="0.3"
+        stroke-dasharray="1000"
+        class="animate-ribbon"
+        style="animation-delay: 0.5s"
+      />
+
+      <!-- Hearts -->
+      <use
+        href="#heart"
+        x="100"
+        y="500"
+        width="40"
+        height="40"
+        class="animate-heart"
+        opacity="0.4"
+      />
+      <use
+        href="#heart"
+        x="1780"
+        y="450"
+        width="35"
+        height="35"
+        class="animate-heart"
+        style="animation-delay: 0.5s"
+        opacity="0.4"
+      />
+      <use
+        href="#heart"
+        x="180"
+        y="850"
+        width="30"
+        height="30"
+        class="animate-heart"
+        style="animation-delay: 1s"
+        opacity="0.5"
+      />
+
+      <!-- Diamonds -->
+      <use
+        href="#diamond"
+        x="250"
+        y="280"
+        width="30"
+        height="40"
+        class="animate-float-petal"
+        style="animation-delay: 0.5s"
+      />
+      <use
+        href="#diamond"
+        x="1650"
+        y="330"
+        width="25"
+        height="33"
+        class="animate-float-petal"
+        style="animation-delay: 1.5s"
+      />
+      <use
+        href="#diamond"
+        x="300"
+        y="730"
+        width="28"
+        height="37"
+        class="animate-float-petal"
+        style="animation-delay: 2.5s"
+      />
+
+      <!-- Sparkles -->
+      <use
+        href="#sparkle"
+        x="400"
+        y="150"
+        width="20"
+        height="20"
+        class="animate-sparkle"
+      />
+      <use
+        href="#sparkle"
+        x="1500"
+        y="200"
+        width="18"
+        height="18"
+        class="animate-sparkle"
+        style="animation-delay: 0.5s"
+      />
+      <use
+        href="#sparkle"
+        x="350"
+        y="850"
+        width="22"
+        height="22"
+        class="animate-sparkle"
+        style="animation-delay: 1s"
+      />
+      <use
+        href="#sparkle"
+        x="1550"
+        y="900"
+        width="16"
+        height="16"
+        class="animate-sparkle"
+        style="animation-delay: 1.5s"
+      />
+      <use
+        href="#sparkle"
+        x="500"
+        y="500"
+        width="15"
+        height="15"
+        class="animate-sparkle"
+        style="animation-delay: 2s"
+      />
+      <use
+        href="#sparkle"
+        x="1400"
+        y="550"
+        width="17"
+        height="17"
+        class="animate-sparkle"
+        style="animation-delay: 2.5s"
+      />
+    </svg>
+
+    <!-- Content -->
+    <div
+      class="relative min-h-screen flex items-center justify-center p-4 py-8"
+      x-data="registerForm()"
+    >
+      <div class="w-full max-w-md">
+        <!-- Header -->
+        <div class="text-center mb-6">
+          <h1
+            class="font-elegant text-5xl md:text-6xl font-semibold text-purple-600 mb-2"
+          >
+            Join Us
+          </h1>
+          <p class="font-soft text-lg text-purple-400">Celebrate Women's Day</p>
+        </div>
+
+        <!-- Register Card -->
+        <div class="glass-lavender rounded-3xl p-8 shadow-2xl">
+          <h2 class="font-elegant text-3xl text-center text-gray-700 mb-6">
+            Create Account
+          </h2>
+
+          <!-- Error Message -->
+          <div
+            x-show="error"
+            x-transition
+            class="mb-4 p-3 rounded-xl bg-red-100 border border-red-300 text-red-600 text-sm text-center"
+          >
+            <span x-text="error"></span>
+          </div>
+
+          <form @submit.prevent="submit" class="space-y-4">
+            <!-- Name Field -->
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1"
+                >Name</label
+              >
+              <input
+                type="text"
+                x-model="name"
+                @input="validateName"
+                :class="{'border-red-400': nameError, 'border-green-400': nameValid}"
+                class="w-full px-4 py-3 rounded-xl bg-white/50 border-2 border-purple-200 focus:border-purple-400 focus:outline-none transition-all"
+                placeholder="Your name"
+              />
+              <p
+                x-show="nameError"
+                x-text="nameError"
+                class="mt-1 text-xs text-red-500"
+              ></p>
+            </div>
+
+            <!-- Email Field -->
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1"
+                >Email</label
+              >
+              <div class="relative">
+                <input
+                  type="email"
+                  x-model="email"
+                  @blur="validateEmail"
+                  @input="clearFieldError('email')"
+                  :class="{'border-red-400': emailError, 'border-green-400': emailValid}"
+                  class="w-full px-4 py-3 rounded-xl bg-white/50 border-2 border-purple-200 focus:border-purple-400 focus:outline-none transition-all"
+                  placeholder="your@email.com"
+                />
+                <div class="absolute right-3 top-1/2 -translate-y-1/2">
+                  <svg
+                    x-show="validatingEmail"
+                    class="w-5 h-5 animate-spin text-purple-400"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <circle
+                      class="opacity-25"
+                      cx="12"
+                      cy="12"
+                      r="10"
+                      stroke="currentColor"
+                      stroke-width="4"
+                    ></circle>
+                    <path
+                      class="opacity-75"
+                      fill="currentColor"
+                      d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                    ></path>
+                  </svg>
+                  <svg
+                    x-show="emailValid && !validatingEmail"
+                    class="w-5 h-5 text-green-500"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <p
+                x-show="emailError"
+                x-text="emailError"
+                class="mt-1 text-xs text-red-500"
+              ></p>
+              <p
+                x-show="emailValid && !emailError"
+                class="mt-1 text-xs text-green-500"
+                x-text="emailMessage"
+              ></p>
+            </div>
+
+            <!-- Password Field -->
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1"
+                >Password</label
+              >
+              <div class="relative">
+                <input
+                  :type="showPassword ? 'text' : 'password'"
+                  x-model="password"
+                  @input="validatePassword"
+                  :class="{'border-red-400': passwordError, 'border-green-400': passwordValid}"
+                  class="w-full px-4 py-3 rounded-xl bg-white/50 border-2 border-purple-200 focus:border-purple-400 focus:outline-none transition-all"
+                  placeholder="Create password"
+                />
+                <button
+                  type="button"
+                  @click="showPassword = !showPassword"
+                  class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+                >
+                  <svg
+                    x-show="!showPassword"
+                    class="w-5 h-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                    />
+                  </svg>
+                  <svg
+                    x-show="showPassword"
+                    class="w-5 h-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.542-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.542 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <!-- Password Strength Bar -->
+              <div class="mt-2">
+                <div class="flex gap-1">
+                  <div
+                    class="h-1.5 flex-1 rounded-full transition-all duration-300"
+                    :class="passwordStrength >= 1 ? (passwordStrength >= 3 ? 'bg-green-400' : passwordStrength >= 2 ? 'bg-yellow-400' : 'bg-red-400') : 'bg-gray-200'"
+                  ></div>
+                  <div
+                    class="h-1.5 flex-1 rounded-full transition-all duration-300"
+                    :class="passwordStrength >= 2 ? (passwordStrength >= 3 ? 'bg-green-400' : 'bg-yellow-400') : 'bg-gray-200'"
+                  ></div>
+                  <div
+                    class="h-1.5 flex-1 rounded-full transition-all duration-300"
+                    :class="passwordStrength >= 3 ? 'bg-green-400' : 'bg-gray-200'"
+                  ></div>
+                  <div
+                    class="h-1.5 flex-1 rounded-full transition-all duration-300"
+                    :class="passwordStrength >= 4 ? 'bg-green-400' : 'bg-gray-200'"
+                  ></div>
+                </div>
+                <p
+                  class="mt-1 text-xs"
+                  :class="passwordError ? 'text-red-500' : 'text-gray-500'"
+                  x-text="passwordMessage"
+                ></p>
+              </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              :disabled="loading"
+              class="w-full py-3 px-4 bg-gradient-to-r from-purple-400 to-fuchsia-500 hover:from-purple-500 hover:to-fuchsia-600 text-white font-medium rounded-xl shadow-lg transition-all transform hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+            >
+              <span x-show="!loading">Create Account</span>
+              <span x-show="loading" class="flex items-center justify-center">
+                <svg
+                  class="w-5 h-5 animate-spin mr-2"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <circle
+                    class="opacity-25"
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    stroke-width="4"
+                  ></circle>
+                  <path
+                    class="opacity-75"
+                    fill="currentColor"
+                    d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                  ></path>
+                </svg>
+                Creating...
+              </span>
+            </button>
+          </form>
+
+          <!-- Login Link -->
+          <p class="mt-6 text-center text-gray-500 text-sm">
+            Already have an account?
+            <a
+              href="/login"
+              class="text-purple-500 hover:text-purple-600 font-medium"
+              >Sign in</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function registerForm() {
+        return {
+          name: "",
+          email: "",
+          password: "",
+          showPassword: false,
+          loading: false,
+          error: "",
+          nameError: "",
+          nameValid: false,
+          emailError: "",
+          emailMessage: "",
+          emailValid: false,
+          validatingEmail: false,
+          passwordError: "",
+          passwordMessage: "",
+          passwordValid: false,
+          passwordStrength: 0,
+
+          clearFieldError(field) {
+            if (field === "email") {
+              this.emailError = "";
+            }
+            this.error = "";
+          },
+
+          validateName() {
+            const name = this.name.trim();
+            if (name.length === 0) {
+              this.nameError = "";
+              this.nameValid = false;
+              return;
+            }
+            if (name.length < 2) {
+              this.nameError = "Name must be at least 2 characters";
+              this.nameValid = false;
+              return;
+            }
+            if (!/^[a-zA-Z\s'-]+$/.test(name)) {
+              this.nameError = "Name contains invalid characters";
+              this.nameValid = false;
+              return;
+            }
+            this.nameError = "";
+            this.nameValid = true;
+          },
+
+          async validateEmail() {
+            if (!this.email) {
+              this.emailError = "";
+              this.emailValid = false;
+              return;
+            }
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(this.email)) {
+              this.emailError = "Please enter a valid email";
+              this.emailValid = false;
+              return;
+            }
+
+            this.validatingEmail = true;
+            try {
+              const res = await fetch("/api/validate/email", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ email: this.email, isLogin: false }),
+              });
+              const data = await res.json();
+              if (data.valid) {
+                this.emailValid = true;
+                this.emailError = "";
+                this.emailMessage = data.message;
+              } else {
+                this.emailError = data.message;
+                this.emailValid = false;
+              }
+            } catch (e) {
+              this.emailError = "Validation failed";
+              this.emailValid = false;
+            }
+            this.validatingEmail = false;
+          },
+
+          validatePassword() {
+            const password = this.password;
+            let strength = 0;
+
+            if (password.length === 0) {
+              this.passwordStrength = 0;
+              this.passwordMessage = "";
+              this.passwordError = "";
+              this.passwordValid = false;
+              return;
+            }
+
+            if (password.length >= 8) strength++;
+            if (/[a-z]/.test(password)) strength++;
+            if (/[A-Z]/.test(password)) strength++;
+            if (/[0-9]/.test(password)) strength++;
+            if (/[^a-zA-Z0-9]/.test(password)) strength++;
+
+            this.passwordStrength = Math.min(strength, 4);
+
+            if (password.length < 8) {
+              this.passwordError = "At least 8 characters required";
+              this.passwordMessage = this.passwordError;
+              this.passwordValid = false;
+            } else if (!/[A-Z]/.test(password)) {
+              this.passwordError = "Add an uppercase letter";
+              this.passwordMessage = this.passwordError;
+              this.passwordValid = false;
+            } else if (!/[a-z]/.test(password)) {
+              this.passwordError = "Add a lowercase letter";
+              this.passwordMessage = this.passwordError;
+              this.passwordValid = false;
+            } else if (!/[0-9]/.test(password)) {
+              this.passwordError = "Add a number";
+              this.passwordMessage = this.passwordError;
+              this.passwordValid = false;
+            } else {
+              this.passwordError = "";
+              this.passwordValid = true;
+              const messages = ["Weak", "Fair", "Good", "Strong", "Excellent"];
+              this.passwordMessage =
+                messages[this.passwordStrength] || "Strong password";
+            }
+          },
+
+          async submit() {
+            this.error = "";
+
+            this.validateName();
+            await this.validateEmail();
+            this.validatePassword();
+
+            if (!this.nameValid || !this.emailValid || !this.passwordValid) {
+              this.error = "Please fix the errors above";
+              return;
+            }
+
+            this.loading = true;
+            try {
+              const res = await fetch("/api/register", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  name: this.name,
+                  email: this.email,
+                  password: this.password,
+                }),
+              });
+              const data = await res.json();
+
+              if (data.success) {
+                window.location.href = data.redirect;
+              } else {
+                this.error = data.message;
+              }
+            } catch (e) {
+              this.error = "Connection error. Please try again.";
+            }
+            this.loading = false;
+          },
+        };
+      }
+    </script>
+  </body>
+</html>
